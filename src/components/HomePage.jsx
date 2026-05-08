@@ -26,6 +26,16 @@ const HomePage = () => {
         ))}
       </div>
       <h3 id="rule">Simple rule: first to click on the button is the Mentor</h3>
+      <h2>Or check your medical results</h2>
+      <div className="container">
+        <button
+          type="button"
+          className="button"
+          onClick={() => navigate("/MedicalAnalyzer")}
+        >
+          Medical Result Analyzer
+        </button>
+      </div>
     </>
   );
 };

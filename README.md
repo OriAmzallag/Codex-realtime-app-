@@ -8,6 +8,22 @@ Codex is an interactive platform designed to help teachers and students engage i
 - **Role-Based Access:** Mentors have read-only access while students can modify the code.
 - **Interactive Lessons:** Each lesson focuses on a specific coding challenge with an integrated code editor for hands-on practice.
 - **Socket.IO Integration:** Real-time updates are facilitated using Socket.IO, ensuring seamless collaboration.
+- **Medical Result Analyzer:** Upload a text-based lab report (or paste it) and get a quick recommendation on whether to come to the medical center, based on common reference ranges for glucose, hemoglobin, WBC, blood pressure, cholesterol and more.
+
+## Medical Result Analyzer
+
+Visit `/MedicalAnalyzer` from the home page. Upload a `.txt` document with your
+lab values (one per line, e.g. `Glucose: 95 mg/dL`) or paste the text into the
+form. The app parses recognized markers, compares them against typical adult
+reference ranges, and returns one of three verdicts:
+
+- **No need to come** — all recognized values are within normal ranges.
+- **Schedule a visit** — at least one value is mildly out of range.
+- **Come to the medical center** — at least one value is in the critical band.
+
+The analysis runs entirely in the browser; nothing is uploaded to a server.
+This tool is informational only and is not a substitute for professional
+medical advice.
 
 ## Technologies Used
 

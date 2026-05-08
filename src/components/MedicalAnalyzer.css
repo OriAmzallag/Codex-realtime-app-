@@ -1,0 +1,201 @@
+.medical-page {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 24px 20px 64px;
+  font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1f2937;
+}
+
+.medical-page h1 {
+  font-size: 28px;
+  margin: 8px 0 8px;
+}
+
+.medical-page .lead {
+  color: #475569;
+  margin: 0 0 20px;
+  line-height: 1.45;
+}
+
+.back-link {
+  background: none;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+  padding: 0;
+  font-size: 14px;
+}
+
+.upload-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.file-label {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.file-label input {
+  display: none;
+}
+
+.file-name {
+  color: #475569;
+  font-size: 14px;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0;
+}
+
+.result-text {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13px;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.action-row {
+  display: flex;
+  gap: 12px;
+  margin: 14px 0;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.primary-btn {
+  background: #16a34a;
+  color: white;
+}
+
+.primary-btn:hover {
+  background: #15803d;
+}
+
+.secondary-btn {
+  background: white;
+  color: #1f2937;
+  border-color: #cbd5e1;
+}
+
+.error-box {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.verdict {
+  margin-top: 16px;
+  padding: 18px 20px;
+  border-radius: 10px;
+  border: 1px solid;
+}
+
+.verdict h2 {
+  margin: 0 0 6px;
+  font-size: 22px;
+}
+
+.verdict p {
+  margin: 0 0 12px;
+  line-height: 1.45;
+}
+
+.verdict-ok {
+  background: #f0fdf4;
+  border-color: #86efac;
+  color: #14532d;
+}
+
+.verdict-visit {
+  background: #fffbeb;
+  border-color: #fcd34d;
+  color: #78350f;
+}
+
+.verdict-urgent {
+  background: #fef2f2;
+  border-color: #fca5a5;
+  color: #7f1d1d;
+}
+
+.verdict-unknown {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #334155;
+}
+
+.findings {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0 12px;
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.findings th,
+.findings td {
+  padding: 8px 10px;
+  text-align: left;
+  font-size: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.findings th {
+  background: #f8fafc;
+  color: #334155;
+  font-weight: 600;
+}
+
+.row-normal .status-cell {
+  color: #15803d;
+}
+
+.row-abnormal .status-cell {
+  color: #b45309;
+}
+
+.row-critical .status-cell {
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+.status-cell {
+  text-transform: capitalize;
+}
+
+.disclaimer {
+  font-size: 12px;
+  color: inherit;
+  opacity: 0.8;
+  margin-top: 10px;
+}
